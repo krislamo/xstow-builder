@@ -1,0 +1,8 @@
+services:
+  xstow-builder:
+    build:
+      context: .
+    volumes:
+      - ./build:/build
+    command: >
+      bash -c "cp /src/src/xstow-static /build/xstow"
